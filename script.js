@@ -199,7 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
   instaTriggers.forEach((link) => {
     link.addEventListener("click", (event) => {
       event.preventDefault();
-      const confirmed = window.confirm("I am really sorry I don't want to hurt you 🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺");
+      const confirmed = window.confirm("🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺");
       if (confirmed) {
         window.open(link.href, "_blank", "noopener,noreferrer");
       }
